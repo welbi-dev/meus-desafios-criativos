@@ -10,6 +10,25 @@ Permitir que equipes de Experiência do Cliente (CX) e Gestão de Produtos (PM) 
 
 ---
 
+## 🛠️ Tecnologias Utilizadas
+Inteligência Artificial Generativa (ChatGPT / Claude / Gemini)
+
+Git & GitHub para versionamento de código e documentação
+
+---
+
+## 🚀 Como Utilizar
+Copie o prompt acima contido no bloco de texto.
+
+Cole no modelo de linguagem (LLM) de sua preferência.
+
+Forneça o conjunto de dados com os feedbacks dos clientes logo após o prompt.
+
+---
+
+Receba o diagnóstico estruturado e o plano de ação executivo.
+---
+
 ## 📝 Estrutura do Prompt
 
 ```text
@@ -41,16 +60,5 @@ Restrições:
 - Não inclua dados sensíveis ou de identificação pessoal (PII).
 - Adote linguagem corporativa, objetiva e orientada à tomada de decisão.
 
-🛠️ Tecnologias Utilizadas
-Inteligência Artificial Generativa (ChatGPT / Claude / Gemini)
 
-Git & GitHub para versionamento de código e documentação
 
-🚀 Como Utilizar
-Copie o prompt acima contido no bloco de texto.
-
-Cole no modelo de linguagem (LLM) de sua preferência.
-
-Forneça o conjunto de dados com os feedbacks dos clientes logo após o prompt.
-
-Receba o diagnóstico estruturado e o plano de ação executivo.
